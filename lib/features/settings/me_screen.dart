@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -34,7 +35,8 @@ class MeScreen extends ConsumerWidget {
         const SizedBox(height: 16),
         Text(l.disclaimer, style: contentStyle(context, text.bodySmall)),
         const SizedBox(height: 24),
-        Text(l.debugBuild, style: text.bodySmall?.copyWith(color: Theme.of(context).colorScheme.error)),
+        if (kDebugMode)
+          Text(l.debugBuild, style: text.bodySmall?.copyWith(color: Theme.of(context).colorScheme.error)),
       ],
     );
   }

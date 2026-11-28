@@ -25,3 +25,4 @@ android/key.properties
 
 # Built release packages (large binaries, rebuildable)
 /releases/
+.secrets/
