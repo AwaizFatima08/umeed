@@ -117,8 +117,12 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(exercise.title),
-        actions: const [HelpNowButton(), SizedBox(width: 12)],
+        title: FittedBox(
+          fit: BoxFit.scaleDown,
+          alignment: AlignmentDirectional.centerStart,
+          child: Text(exercise.title),
+        ),
+        actions: const [HelpNowButton(compact: true), SizedBox(width: 12)],
       ),
       body: body,
     );

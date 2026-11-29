@@ -62,7 +62,7 @@ class _BreathingScreenState extends State<BreathingScreen>
     return Scaffold(
       appBar: AppBar(
         title: Text(_pattern.name(l)),
-        actions: const [HelpNowButton(), SizedBox(width: 12)],
+        actions: const [HelpNowButton(compact: true), SizedBox(width: 12)],
       ),
       body: SafeArea(
         child: Column(

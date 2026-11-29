@@ -26,6 +26,16 @@ class UmeedApp extends ConsumerWidget {
       theme: buildTheme(Brightness.light, locale),
       darkTheme: buildTheme(Brightness.dark, locale),
       routerConfig: ref.watch(routerProvider),
+      // Keep phone-sized content readable on tablets: centred column.
+      builder: (context, child) => ColoredBox(
+        color: Theme.of(context).colorScheme.surface,
+        child: Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 600),
+            child: child,
+          ),
+        ),
+      ),
     );
   }
 }

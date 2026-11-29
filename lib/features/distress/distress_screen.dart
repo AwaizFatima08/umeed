@@ -39,7 +39,7 @@ class _DistressScreenState extends State<DistressScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text(l.distressTitle),
-        actions: const [HelpNowButton(), SizedBox(width: 12)],
+        actions: const [HelpNowButton(compact: true), SizedBox(width: 12)],
       ),
       body: SafeArea(
         child: _index < 0

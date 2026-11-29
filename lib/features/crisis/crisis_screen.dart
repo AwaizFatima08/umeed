@@ -32,10 +32,14 @@ class CrisisScreen extends StatelessWidget {
                   const SizedBox(height: 8),
                   Text(l.guidanceBody, style: contentStyle(context, text.bodyMedium)),
                   const SizedBox(height: 4),
-                  Text(
-                    supportEmail,
-                    textDirection: TextDirection.ltr,
-                    style: text.titleSmall,
+                  FittedBox(
+                    fit: BoxFit.scaleDown,
+                    alignment: AlignmentDirectional.centerStart,
+                    child: Text(
+                      supportEmail,
+                      textDirection: TextDirection.ltr,
+                      style: text.titleSmall,
+                    ),
                   ),
                   const SizedBox(height: 12),
                   FilledButton.icon(

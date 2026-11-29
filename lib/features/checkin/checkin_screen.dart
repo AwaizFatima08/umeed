@@ -45,7 +45,7 @@ class _CheckInScreenState extends ConsumerState<CheckInScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text(l.checkInTitle),
-        actions: const [HelpNowButton(), SizedBox(width: 12)],
+        actions: const [HelpNowButton(compact: true), SizedBox(width: 12)],
       ),
       body: _saved
           ? Padding(
