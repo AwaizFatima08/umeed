@@ -3,8 +3,12 @@
 Developer account: Homilabs (homilabs.smc@gmail.com). Package: `com.homilabs.umeed`. Version 1.0.0+1.
 
 ## Status
+- 30 Nov 2026: new launcher icon (seedling) replaces the default Flutter icon; app stores only the language choice (check-ins are not saved). Policy says min age 13: confirm with Homi in Target audience form.
 - 29 Nov 2026: app created in Play Console (Free, App, en-US). Console: https://play.google.com/console/u/1/developers/9161588402757830740/app/4973944370482853582/app-dashboard . Nothing else filled in yet.
 - 29 Nov 2026: signed AAB built (`releases/umeed-1.0.0+1-release.aab`). Play Console opened on the right account. App not created yet. DRAFT text below awaiting Homi's OK.
+
+- 30 Nov 2026: saved in Play Console: Ads = No; Sign in details = nothing restricted; Category = Health & Fitness; contact email = homilabs.smc@gmail.com (no phone, no website); default listing name, short and full description saved as draft. Screenshots, icon, feature graphic not uploaded yet.
+- 30 Nov 2026: tablet width fixed (600 px column) and compact help button; AAB/APK rebuilt and screenshots recaptured. Commit 36d7fd2.
 
 ## Listing text (DRAFT, needs Homi's OK)
 - App name (max 30): **Umeed: Calm and Self-Help** (24)
@@ -22,7 +26,7 @@ What you can do
 
 Private by design
 - No account and no sign-up
-- Your check-ins and writing stay on your device
+- Nothing you enter is saved or sent anywhere
 - Switch between Urdu and English any time
 
 Important
@@ -35,6 +39,6 @@ Made by HomiLabs, with a clinician's guidance.
 - Category: Health & Fitness. Ads: none. Account: none.
 
 ## Still missing before submit
-- Privacy policy URL (and delete-data page if required)
-- 512×512 icon, 1024×500 feature graphic, 2–8 phone screenshots 1080×1920
+- Privacy policy URL: pages are in `website/` (privacy-policy.html, terms, delete-my-data); to go live at https://umeed.homilabs.org/privacy-policy.html Homi must create the subdomain and deploy
+- Made 30 Nov 2026: `store/play-icon-512.png`, `store/feature-graphic.png` (sources in `assets/branding/`). Phone screenshots are in `store/screenshots/phone/`
 - Data safety, content rating, health declarations: answers to be drafted and checked by Homi

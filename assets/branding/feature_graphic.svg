@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 500" width="1024" height="500">
+<rect width="1024" height="500" fill="#146C5A"/>
+<rect x="60" y="75" width="358" height="358" rx="80" fill="#0F5848"/>
+<g transform="translate(52.8 62.2) scale(0.35)"><path d="M512 800 C512 690 512 600 512 500" fill="none" stroke="#FAF6F0" stroke-width="38" stroke-linecap="round"/>
+<path d="M512 640 C395 640 315 565 305 440 C430 440 510 515 512 640 Z" fill="#A8E6CF"/>
+<path d="M512 545 C512 395 605 305 750 295 C760 440 665 545 512 545 Z" fill="#FAF6F0"/></g>
+<text x="470" y="275" font-family="DejaVu Sans, Noto Sans, sans-serif" font-weight="700" font-size="100" fill="#FAF6F0">Umeed</text>
+<text x="478" y="165" font-family="Noto Nastaliq Urdu" font-size="54" fill="#A8E6CF">امید</text>
+<text x="474" y="335" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="29" fill="#FAF6F0">Calm for stress, worry and low mood</text>
+<text x="474" y="385" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="28" fill="#A8E6CF">Private · Urdu and English</text>
+</svg>
