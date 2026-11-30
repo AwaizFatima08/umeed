@@ -42,3 +42,14 @@ Made by HomiLabs, with a clinician's guidance.
 - Privacy policy URL: pages are in `website/` (privacy-policy.html, terms, delete-my-data); to go live at https://umeed.homilabs.org/privacy-policy.html Homi must create the subdomain and deploy
 - Made 30 Nov 2026: `store/play-icon-512.png`, `store/feature-graphic.png` (sources in `assets/branding/`). Phone screenshots are in `store/screenshots/phone/`
 - Data safety, content rating, health declarations: answers to be drafted and checked by Homi
+
+## Live website (1 Dec 2026)
+- https://umeed.homilabs.org/ (Hostinger PHP/HTML site, uploaded from website/ as a zip)
+- Privacy policy: https://umeed.homilabs.org/privacy-policy.html
+- Terms: https://umeed.homilabs.org/terms.html
+- Delete my data: https://umeed.homilabs.org/delete-my-data.html
+
+## Status (1 Dec 2026)
+- Sent for review: Production, 1.0.0 (1), 176 countries, managed publishing off.
+- Declarations saved: privacy policy URL, ads (none), Advertising ID (no), data safety (nothing collected or shared), health (stress management/relaxation), financial features (none), target age 13-15, 16-17, 18+.
+- Listing description corrected: nothing entered is saved or sent.
